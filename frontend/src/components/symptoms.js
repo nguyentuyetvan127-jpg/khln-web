@@ -45,7 +45,7 @@ const TARGET_TO_TYPE_MAP = {
 
 const DATA_LIST = {
   forehead: [
-    { id: 1, name: "Sốt", desc: "Cảm giác thắt chặt hai bên thái dương", icon: "../asset/symptom-illu/fever.png"},
+    { id: 1, name: "Sốt", desc: "Cảm giác cơ thể nóng hơn bình thường", icon: "../asset/symptom-illu/fever.png"},
     { id: 2, name: "Mệt mỏi", desc: "Cảm giác thắt chặt hai bên thái dương", icon: "../asset/symptom-illu/fatigue.png"},
     { id: 3, name: "Sưng tấy", desc: "Cảm giác thắt chặt hai bên thái dương", icon: "../asset/symptom-illu/swelling.png"},
     { id: 4, name: "Căng cơ", desc: "Cảm giác thắt chặt hai bên thái dương", icon: "../asset/symptom-illu/tension.png"},

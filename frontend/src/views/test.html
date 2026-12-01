@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!--Font chữ-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+        <title>TEST WEB</title>
+        <!-- Nhúng file CSS mà Tailwind biên dịch ra -->
+        <link href="../../../dist/output.css" rel="stylesheet">
+        <!--Icon-->
+        <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+        <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+        <!--Hiệu ứng cuộn-->
+        <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    </head>
+    <body>
+        <section class="bg-[#C8D9E6] py-16 px-4 md:px-8 font-sans">
+            <div class="max-w-6xl mx-auto">
+                <!-- Tiêu đề chính -->
+                <h2 class="text-center text-[#0A194E] text-3xl md:text-5xl font-extrabold uppercase tracking-wide mb-14">
+                ĐỘI NGŨ DỰ ÁN
+                </h2>
+                <!-- Danh sách thành viên -->
+                <div class="flex flex-col gap-12">
+                    <!-- ================= THÀNH VIÊN 1 (Ảnh trái - Chữ phải) ================= -->
+                    <div class="grid grid-cols-1 lg:grid-cols-12 items-center">
+                        <!-- Khối ảnh nền (tràn qua bên phải) -->
+                        <div class="lg:col-span-12 lg:col-start-1 lg:row-start-1 h-90 md:h-107.5 w-full overflow-hidden">
+                            <img src="../asset/home-page.png" 
+                                alt="Pham Gia Cat Tuong" 
+                                class="w-full h-full object-cover">
+                        </div>
+                        <!-- Khối thông tin thẻ trắng (chiếm 6 cột bên phải, đè lên ảnh) -->
+                        <div class="lg:col-span-6 lg:col-start-7 lg:row-start-1 z-10 bg-white p-8 md:p-10 shadow-sm lg:my-6">
+                            <h3 class="text-[#0A194E] text-2xl md:text-3xl font-bold mb-4">
+                                Pham Gia Cat Tuong
+                            </h3>
+                        
+                            <p class="text-[#0A194E] text-sm md:text-base leading-relaxed mb-6">
+                                Nội dung giới thiệu về thành viên, vai trò và câu chuyện đồng hành cùng dự án được trình bày tại đây.
+                            </p>
+
+                            <!-- Khu vực Avatar Chibi + Quote -->
+                            <div class="flex items-center gap-6">
+                                <img src="../asset/BHJV.png" 
+                                    alt="Avatar chibi" 
+                                    class="w-20 h-20 md:w-24 md:h-24 rounded-full object-cover bg-[#A3CBE8] shrink-0">
+                                <span class="text-[#0A194E] italic font-medium text-base">
+                                "Câu nói yêu thích hoặc quote tại đây"
+                                </span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- ================= THÀNH VIÊN 2 (Chữ trái - Ảnh phải) ================= -->
+                    <div class="grid grid-cols-1 lg:grid-cols-12 items-center">
+                        
+                        <!-- Khối thông tin thẻ trắng (chiếm 6 cột bên trái, đè lên ảnh) -->
+                        <div class="lg:col-span-6 lg:col-start-1 lg:row-start-1 z-10 bg-white p-8 md:p-10 shadow-sm lg:my-6 order-2 lg:order-0">
+                        <h3 class="text-[#0A194E] text-2xl md:text-3xl font-bold mb-4">
+                            Nguyen Tuyet Van
+                        </h3>
+                        
+                        <p class="text-[#0A194E] text-sm md:text-base leading-relaxed mb-6">
+                            Nội dung giới thiệu về thành viên, vai trò và câu chuyện đồng hành cùng dự án được trình bày tại đây.
+                        </p>
+
+                        <!-- Khu vực Quote + Avatar Chibi (đảo vị trí sang phải giống ảnh mẫu) -->
+                        <div class="flex items-center justify-end gap-6">
+                            <span class="text-[#0A194E] italic font-medium text-base">
+                            "Câu nói yêu thích hoặc quote tại đây"
+                            </span>
+                            <img src="../asset/BHJT.png" 
+                                alt="Avatar chibi" 
+                                class="w-20 h-20 md:w-24 md:h-24 rounded-full object-cover bg-[#A3CBE8] shrink-0">
+                        </div>
+                        </div>
+
+                        <!-- Khối ảnh nền (tràn qua bên trái) -->
+                        <div class="lg:col-span-12 lg:col-start-1 lg:row-start-1 h-90 md:h-107.5 w-full overflow-hidden order-1 lg:order-0">
+                            <img src="../asset/home-page.png" 
+                                alt="Nguyen Tuyet Van" 
+                                class="w-full h-full object-cover">
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+            </section>
+    </body>
+</html>

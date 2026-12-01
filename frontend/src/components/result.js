@@ -612,11 +612,11 @@ function renderResult(diseases) {
             <div class="lg:hidden flex flex-col w-full pb-4">
               <div class="alert-header flex flex-row items-center gap-2 cursor-pointer">
                   <ion-icon name="information-circle" class="text-lg text-[#253464]"></ion-icon>
-                  <span class="text-[#253464] font-semibold lg:text-[20px] text-[15px]">How to interpret this match?</span>
+                  <span class="text-[#253464] font-semibold lg:text-[20px] text-[15px]">Lưu ý về kết quả của bạn</span>
                   <ion-icon name="chevron-down-outline" class="toggle-icon lg:text-[20px] text-[18px] text-[#253464]"></ion-icon>
               </div>
               <div class="alert-content max-h-0 overflow-hidden w-full px-2 transition-all duration-200">
-                  <span class="text-[#253464] font-medium lg:text-[16px] text-[13px]">Please don't take these matches as absolute certainties. To get the clearest, safest answers, checking in with a doctor is always your best move.</span>
+                  <span class="text-[#253464] font-medium lg:text-[16px] text-[13px]">Những kết quả tương thích trên không mang tính khẳng định tuyệt đối. Lựa chọn an toàn và rõ ràng nhất cho bạn lúc này luôn là trao đổi trực tiếp với bác sĩ.</span>
               </div>
             </div>
 
@@ -767,6 +767,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // 2. Chạy thuật toán chẩn đoán
   const rawResults = diagnose(userInputs, DISEASES_DB);
 
+
   // 3. Lọc bệnh được hiển thị & Lấy tối đa 5 BỆNH KẾT QUẢ khớp nhất (OUTPUT 5 KẾT QUẢ)
   const finalDiseases = rawResults
     .filter(res => res.is_visible && res.match_percentage > 0)
@@ -774,9 +775,12 @@ document.addEventListener("DOMContentLoaded", () => {
     .map(res => {
       const fullInfo = DISEASES_FULL_INFO[res.disease_id] || {};
       const nextStepImagePath = `../asset/nextStep/${res.risk_level}.png`;
+      // TẮT WARNING: Nếu trigger_warning = false, ép màu về xanh an toàn
+      const finalColor = res.trigger_warning ? res.background_color : "#84C5E4";
       return {
         ...res,
         ...fullInfo,
+        background_color: finalColor,
         nextStepImagePath,
         matchText: `${res.match_tier}`,
         advice: fullInfo.advice || '',

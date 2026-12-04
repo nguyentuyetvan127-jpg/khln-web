@@ -74,19 +74,78 @@
     </section>
 
     <!--Behind the scenes-->
-    <section class="h-screen flex flex-col justify-center items-center bg-[#C4DDE9] w-full lg:px-20 px-5 gap-6">
-        <!--Tiêu đề-->
-        <div class="">
-            <p class="text-[#253464] lg:text-[58px] text-[51px] font-semibold">ĐỘI NGŨ DỰ ÁN</p>
-        </div>
-        <!--Nội dung-->
-        <div class="flex lg:flex-row flex-col justify-between items-center lg:w-4/5 lg:mx-auto gap-6">
-            <div data-aos="fade-down" class="flex lg:flex-col flex-row lg:items-center items-start justify-center lg:gap-2 gap-6">
-                <img src="../asset/BHJT.png" class="lg:w-50 lg:h-50 w-35 h-35 rounded-full object-cover">
-                <div class="flex flex-col items-center justify-center">
-                    <p class="text-[#091A4F] font-medium lg:text-[30px] text-[30px] text-center">Mình tên là Cát Tường (Jay)</p>
-                    <p class="text-[#253464] font-medium lg:text-[20px] text-[20px] text-center max-w-70">Mình muốn làm bác sĩ trong tương lai.</p>
+    <section class="bg-[#C8D9E6] py-16 px-4 md:px-8">
+        <div class="max-w-6xl mx-auto">
+            <!-- Tiêu đề chính -->
+            <h2 class="text-center text-[#0A194E] text-3xl md:text-5xl font-bold uppercase tracking-wide mb-14">
+            ĐỘI NGŨ DỰ ÁN
+            </h2>
+            <!-- Danh sách thành viên -->
+            <div class="flex flex-col gap-12">
+                <!-- ================= THÀNH VIÊN 1 (Ảnh trái - Chữ phải) ================= -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 items-center">
+                    <!-- Khối ảnh nền (tràn qua bên phải) -->
+                    <div class="lg:col-span-12 lg:col-start-1 lg:row-start-1 h-90 md:h-107.5 w-full overflow-hidden">
+                        <img src="../asset/about_us_CatTuong.png" 
+                            alt="Pham Gia Cat Tuong" 
+                            class="w-full h-full object-cover">
+                    </div>
+                    <!-- Khối thông tin thẻ trắng (chiếm 6 cột bên phải, đè lên ảnh) -->
+                    <div class="lg:col-span-6 lg:col-start-7 lg:row-start-1 z-10 bg-white p-8 md:p-10 shadow-sm lg:my-6">
+                        <h3 class="text-[#0A194E] text-2xl md:text-3xl font-bold mb-4">
+                            Phạm Gia Cát Tường  
+                        </h3>
+                    
+                        <p class="text-[#0A194E] text-sm md:text-base leading-relaxed mb-6">
+                            Nội dung giới thiệu về thành viên, vai trò và câu chuyện đồng hành cùng dự án được trình bày tại đây.
+                        </p>
+
+                        <!-- Khu vực Avatar Chibi + Quote -->
+                        <div class="flex items-center gap-6">
+                            <img src="../asset/about_us_icon_CatTuong.png" 
+                                alt="Avatar chibi" 
+                                class="w-20 h-20 md:w-24 md:h-24 rounded-full object-cover bg-[#A3CBE8] shrink-0">
+                            <span class="text-[#0A194E] italic font-medium text-base">
+                                "Sói cô đơn gặp chó vô ơn"
+                            </span>
+                        </div>
+                    </div>
+
                 </div>
+
+                <!-- ================= THÀNH VIÊN 2 (Chữ trái - Ảnh phải) ================= -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 items-center">
+                    
+                    <!-- Khối thông tin thẻ trắng (chiếm 6 cột bên trái, đè lên ảnh) -->
+                    <div class="lg:col-span-6 lg:col-start-1 lg:row-start-1 z-10 bg-white p-8 md:p-10 shadow-sm lg:my-6 order-2 lg:order-0">
+                    <h3 class="text-[#0A194E] text-2xl md:text-3xl font-bold mb-4">
+                        Nguyễn Tuyết Vân
+                    </h3>
+                    
+                    <p class="text-[#0A194E] text-sm md:text-base leading-relaxed mb-6">
+                        Nội dung giới thiệu về thành viên, vai trò và câu chuyện đồng hành cùng dự án được trình bày tại đây.
+                    </p>
+
+                    <!-- Khu vực Quote + Avatar Chibi (đảo vị trí sang phải giống ảnh mẫu) -->
+                    <div class="flex items-center justify-end gap-6">
+                        <span class="text-[#0A194E] italic font-medium text-base">
+                            "Người luôn tệ trong vai người tuôn lệ"
+                        </span>
+                        <img src="../asset/about_us_icon_TuyetVan.png" 
+                            alt="Avatar chibi" 
+                            class="w-20 h-20 md:w-24 md:h-24 rounded-full object-cover bg-[#A3CBE8] shrink-0">
+                    </div>
+                    </div>
+
+                    <!-- Khối ảnh nền (tràn qua bên trái) -->
+                    <div class="lg:col-span-12 lg:col-start-1 lg:row-start-1 h-90 md:h-107.5 w-full overflow-hidden order-1 lg:order-0">
+                        <img src="../asset/about_us_TuyetVan.png" 
+                            alt="Nguyen Tuyet Van" 
+                            class="w-full h-full object-cover">
+                    </div>
+
+                </div>
+
             </div>
         </div>
     </section>
